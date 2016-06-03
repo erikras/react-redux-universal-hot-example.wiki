@@ -8,4 +8,4 @@ List of all constants defined inside this project:
 These constants are defined inside three files:
 * `webpack/dev.config.js` - used for running development server (`npm run dev`)
 * `webpack/prod.config.js` - used for running production server (`npm start`) and for production builds (`npm build`)
-* `bin/server.js` - used for running development/production server (for server side rendering)
+* `bin/server.js` - used for running development/production server (handles server side rendering and serving app content for Webpack)
